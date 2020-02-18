@@ -1,14 +1,14 @@
-Welcome to the data-science-portfolio wiki!
+**Welcome to the data-science-portfolio wiki!**
 
-Table of contents(WIP): 
+**Table of contents(WIP): **
 
-* Data [Interviewqs.com](https://www.interviewqs.com/) Questions - awesome newsletter! My attempt to solve the questions using SQL,Python, and R
+*** Data [Interviewqs.com](https://www.interviewqs.com/) Questions - awesome newsletter! My attempt to solve the questions using SQL,Python, and R**
 
 
 <img width="504" alt="Screen Shot 2019-12-11 at 4 37 28 PM" src="https://user-images.githubusercontent.com/57107529/70670682-fc01a780-1c36-11ea-96b7-a3adb2393669.png">
 
 <img width="511" alt="Screen Shot 2020-02-18 at 12 24 05 AM" src="https://user-images.githubusercontent.com/57107529/74713111-1468e200-51e5-11ea-853e-63d12e7d2969.png">
 
--- Question 3 was intentionally skipped due to relevance; moving on to question 4 ---
+**-- Question 3 was intentionally skipped due to relevance; moving on to question 4 ---**
 
 <img width="512" alt="Screen Shot 2020-02-18 at 12 23 40 AM" src="https://user-images.githubusercontent.com/57107529/74713180-424e2680-51e5-11ea-8d82-c6270e2c86b7.png">
