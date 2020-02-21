@@ -15,5 +15,7 @@
 
 <img width="636" alt="Screen Shot 2020-02-18 at 5 57 42 PM" src="https://user-images.githubusercontent.com/57107529/74791692-74f52f00-5278-11ea-9a18-96fe22a12e74.png">
 
+**-- Question 6 & 7 were intentionally skipped due to relevance; moving on to question 8 ---**
+
 <img width="592" alt="Screen Shot 2020-02-21 at 6 48 43 AM" src="https://user-images.githubusercontent.com/57107529/75039737-899f1600-5476-11ea-8cf6-041e8217e811.png">
 
