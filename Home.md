@@ -19,3 +19,5 @@
 
 <img width="592" alt="Screen Shot 2020-02-21 at 6 48 43 AM" src="https://user-images.githubusercontent.com/57107529/75039737-899f1600-5476-11ea-8cf6-041e8217e811.png">
 
+<img width="518" alt="Screen Shot 2020-02-24 at 8 25 44 AM" src="https://user-images.githubusercontent.com/57107529/75298007-91501900-57ee-11ea-8d0e-66ac91e4e381.png">
+
